@@ -12,7 +12,7 @@
 
 ---
 
-## Tech stack
+<h3 align="center">Tech stack</h3>
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,cs,postgres,redis,rabbitmq,docker,kubernetes,aws,git,gitlab,github,unity,godot&perline=7" alt="Languages, databases and tools" /></a>
