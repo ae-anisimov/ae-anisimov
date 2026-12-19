@@ -1,35 +1,32 @@
-<h2 align='center'> Hi there 👋 I'm Aleksandr</h2>
-<p align='center'> I am digital nomad and work as a python developer. </p>
+<h1 align="center">Hi, I'm Aleksandr 👋</h1>
 
-<p align='center'>
-  <a href="https://lab15.ru/"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=Lab15.ru&color=FFFF00&logoColor=Black&label=" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/a.e.anisimov/"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=Instagram&color=E4405F&logo=Instagram&logoColor=FFFFFF&label=" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:on15floor@gmail.com"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=Gmail&color=EA4335&logo=Gmail&logoColor=FFFFFF&label=" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/ae_anisimov"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=Telegram&color=26A5E4&logo=Telegram&logoColor=FFFFFF&label=" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/ae-anisimov"><img src="https://img.shields.io/static/v1?style=for-the-badge&message=LinkedIn&color=0A66C2&logo=LinkedIn&logoColor=FFFFFF&label=" /></a>
+<p align="center">
+  <b>Senior Software Engineer</b> · Python Fullstack · Internal Tools & Automation
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/ae-anisimov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/ae_anisimov"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:on15floor@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-#### 💼 My skills
-![Python](https://img.shields.io/static/v1?style=for-the-badge&message=Python&color=3776AB&logo=Python&logoColor=FFFFFF&label=)
-![Flask](https://img.shields.io/static/v1?style=for-the-badge&message=Flask&color=000000&logo=Flask&logoColor=FFFFFF&label=)
-![Tornado](https://img.shields.io/static/v1?style=for-the-badge&message=Tornado&color=0A9EDC&logo=Tornado&logoColor=FFFFFF&label=)
-![Django](https://img.shields.io/static/v1?style=for-the-badge&message=Django&color=092E20&logo=Django&logoColor=FFFFFF&label=)
-![JavaScript](https://img.shields.io/static/v1?style=for-the-badge&message=JavaScript&color=222222&logo=JavaScript&logoColor=F7DF1E&label=)
-![Bootstrap](https://img.shields.io/static/v1?style=for-the-badge&message=Bootstrap&color=7952B3&logo=Bootstrap&logoColor=FFFFFF&label=)
-![SQL](https://img.shields.io/static/v1?style=for-the-badge&message=SQL&color=003B57&logo=SQLite&logoColor=FFFFFF&label=)
-![MongoDB](https://img.shields.io/static/v1?style=for-the-badge&message=MongoDB&color=47A248&logo=MongoDB&logoColor=FFFFFF&label=)
+## Tech stack
 
-![HTML5](https://img.shields.io/static/v1?style=flat-square&message=HTML5&color=E34F26&logo=HTML5&logoColor=FFFFFF&label=)
-![Markdown](https://img.shields.io/static/v1?style=flat-square&message=Markdown&color=000000&logo=Markdown&logoColor=FFFFFF&label=)
-![Jinja](https://img.shields.io/static/v1?style=flat-square&message=Jinja&color=B41717&logo=Jinja&logoColor=FFFFFF&label=)
-![CSS3](https://img.shields.io/static/v1?style=flat-square&message=CSS3&color=1572B6&logo=CSS3&logoColor=FFFFFF&label=)
-![Linux](https://img.shields.io/static/v1?style=flat-square&message=Linux&color=222222&logo=Linux&logoColor=FCC624&label=)
-![JSON](https://img.shields.io/static/v1?style=flat-square&message=JSON&color=000000&logo=JSON&logoColor=FFFFFF&label=)
-![Git](https://img.shields.io/static/v1?style=flat-square&message=Git&color=F05032&logo=Git&logoColor=FFFFFF&label=)
-![Mercurial](https://img.shields.io/static/v1?style=flat-square&message=Mercurial&color=999999&logo=Mercurial&logoColor=FFFFFF&label=)
-![TeamCity](https://img.shields.io/static/v1?style=for-the-badge&message=TeamCity&color=000000&logo=TeamCity&logoColor=FFFFFF&label=)
-![GitLab](https://img.shields.io/static/v1?style=for-the-badge&message=GitLab&color=FC6D26&logo=GitLab&logoColor=FFFFFF&label=)
-![Pytest](https://img.shields.io/static/v1?style=for-the-badge&message=Pytest&color=0A9EDC&logo=Pytest&logoColor=FFFFFF&label=)
-![Selenium](https://img.shields.io/static/v1?style=for-the-badge&message=Selenium&color=43B02A&logo=Selenium&logoColor=FFFFFF&label=)
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,js,cs,postgres,redis,rabbitmq,docker,kubernetes,aws,git,gitlab,github,unity,godot&perline=7" alt="Languages, databases and tools" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flask-2b3137?style=flat&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Django-2b3137?style=flat&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-2b3137?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Celery-2b3137?style=flat&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/Pytest-2b3137?style=flat&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Selenium-2b3137?style=flat&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/WebSocket-2b3137?style=flat&logo=socketdotio&logoColor=white" alt="WebSocket" />
+  <img src="https://img.shields.io/badge/Claude_Code-2b3137?style=flat&logo=claude&logoColor=white" alt="Claude Code" />
+</p>
+
+<p align="center"><sub>Open to interesting conversations about backend, tooling and automation — feel free to reach out.</sub></p>
