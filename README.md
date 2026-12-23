@@ -1,13 +1,14 @@
 <h1 align="center">Hi, I'm Aleksandr 👋</h1>
 
 <p align="center">
-  <b>Senior Software Engineer</b> · Python Fullstack · Internal Tools & Automation
+  <b>Senior Software Engineer</b> · Python Backend · Internal Tools & Automation
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ae-anisimov"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/ae_anisimov"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:on15floor@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ae-anisimov.github.io"><img src="https://img.shields.io/badge/Website-050507?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/ae_anisimov"><img src="https://img.shields.io/badge/Telegram-050507?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:anisimov_ae@proton.me"><img src="https://img.shields.io/badge/Email-050507?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/ae-anisimov"><img src="https://img.shields.io/badge/LinkedIn-050507?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
