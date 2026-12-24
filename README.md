@@ -27,7 +27,11 @@
   <img src="https://img.shields.io/badge/Pytest-2b3137?style=flat&logo=pytest&logoColor=white" alt="Pytest" />
   <img src="https://img.shields.io/badge/Selenium-2b3137?style=flat&logo=selenium&logoColor=white" alt="Selenium" />
   <img src="https://img.shields.io/badge/WebSocket-2b3137?style=flat&logo=socketdotio&logoColor=white" alt="WebSocket" />
-  <img src="https://img.shields.io/badge/Claude_Code-2b3137?style=flat&logo=claude&logoColor=white" alt="Claude Code" />
+  <br />
+  <img src="https://img.shields.io/badge/LLM_APIs-2b3137?style=flat" alt="LLM APIs" />
+  <img src="https://img.shields.io/badge/RAG-2b3137?style=flat" alt="RAG" />
+  <img src="https://img.shields.io/badge/Vector_Search-2b3137?style=flat" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/Agentic_Coding-2b3137?style=flat" alt="Agentic Coding" />
 </p>
 
 <p align="center"><sub>Open to interesting conversations about backend, tooling and automation — feel free to reach out.</sub></p>
